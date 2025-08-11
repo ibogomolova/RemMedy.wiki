@@ -20,15 +20,15 @@ RemMedy — медицинское приложение-напоминалка. 
 
 ```mermaid
 graph LR
-  Client[Client (Mobile/Web)] -->|HTTP REST| API[Spring Boot REST API]
-  API --> Controllers[Controller Layer]
-  Controllers --> Services[Service Layer]
-  Services --> Repos[Repository Layer (Spring Data JPA)]
-  Repos --> Postgres[(PostgreSQL DB)]
-  Services --> Scheduler[Scheduler (@Scheduled)]
-  Scheduler -->|SMTP| SMTP[SMTP Mail Server]
-  Scheduler -->|Push API| Push[Push Notification Service (optional)]
-  API --> Swagger[OpenAPI / Swagger UI]
+  Client["Client (Mobile/Web)"] -->|HTTP REST| API["Spring Boot REST API"]
+  API --> Controllers["Controller Layer"]
+  Controllers --> Services["Service Layer"]
+  Services --> Repos["Repository Layer (Spring Data JPA)"]
+  Repos --> Postgres[("(PostgreSQL DB)")]
+  Services --> Scheduler["Scheduler (@Scheduled)"]
+  Scheduler -->|SMTP| SMTP["SMTP Mail Server"]
+  Scheduler -->|Push API| Push["Push Notification Service (optional)"]
+  API --> Swagger["OpenAPI / Swagger UI"]
 ```
 
 
