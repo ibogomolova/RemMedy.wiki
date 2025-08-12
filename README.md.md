@@ -101,7 +101,7 @@ spring.mail.properties.mail.smtp.ssl.enable=true
 
 # Liquibase changelog
 liquibase.change-log=classpath:db/changelog-master.yaml
-```
+
 Совет: храните пароли и секреты в переменных окружения или secret manager (Vault / cloud secrets).
 
 6. Docker / docker-compose (будет :(...)
@@ -173,7 +173,6 @@ Scheduler отправляет дубликаты: убедись, что пом
 
 Полезные команды
 
-```
 # Запуск приложения
 ./mvnw spring-boot:run
 
@@ -181,4 +180,4 @@ Scheduler отправляет дубликаты: убедись, что пом
 ./mvnw clean package -DskipTests
 
 # Запуск тестов
-./mvnw test```
+./mvnw test
