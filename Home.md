@@ -4,14 +4,11 @@
 
 ## 📚 Основные разделы
 - [📄 README](README.md) — основная информация о проекте.
-- [📊 Диаграммы](diagrams.md) — схемы и визуализации.
 
 ## 🛠️ Разработка
 - [📝 System Design](system_design.md) — архитектура проекта
-- [🏗️ Архитектура](architecture.md) — описание архитектуры системы.
 - [📡 API Endpoints](api_endpoints.md) — документация по API.
 - [🧩 Сущности](entities.md) — описание основных сущностей системы.
-- [🐞 Issue](issues.md) — описание задач и багов.
 
 ## ⚙️ Операции
 - [⚙️ Конфигурация](configuration.md) — настройка окружения.
@@ -24,6 +21,6 @@
 ---
 
 ## 🔍 Быстрый поиск
+- [📝 System Design](system_design.md)
 - [📡 API Endpoints](api_endpoints.md)
-- [🏗️ Архитектура](architecture.md)
 - [🚀 Развертывание](deployment.md)
